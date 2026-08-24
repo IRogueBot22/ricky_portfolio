@@ -25,6 +25,7 @@ export const GRAPHIC_ROW2 = [
 ];
 
 export const UIUX_PROJECTS = [
+  { title: "RANGMANCH CLUB WEBSITE", img: A("rangmanch_home.png"), desc: "A modern, interactive website designed for Rangmanch Club featuring event showcases, member sections, and responsive design.", link: "https://rangmanchclub.vercel.app/" },
   { title: "Stuverse Home Page", img: A("stuverse.png"), desc: "A sleek glassmorphism login/signup page featuring frosted-glass cards, soft shadows, and blurred backgrounds to draw attention to the authentication form. The layout uses clear input fields and balanced spacing to make the sign-in and registration experience intuitive, modern, and visually engaging.", link: "https://www.figma.com/design/cF9QnNKu5MB5zy07kQep2P/Stuverse-home-page" },
   { title: "Glass Morphism Effect Login/Signup page", img: A("glassmorphism.png"), desc: "A sleek glassmorphism login/signup page featuring frosted-glass cards, soft shadows, and blurred backgrounds to draw attention to the authentication form. The layout uses clear input fields and balanced spacing to make the sign-in and registration experience intuitive, modern, and visually engaging.", link: "https://www.figma.com/design/bkvbvRVpzypkDSdVgt8Lwe/glassmorphism-login" },
 ];

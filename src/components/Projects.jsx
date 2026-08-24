@@ -48,17 +48,19 @@ export default function Projects() {
               <p className="uiux-img-title">{p.title}</p>
             </div>
             <div className="uiux-right">
-              <motion.a 
-                href={p.link} 
-                target="_blank" 
-                rel="noreferrer" 
-                className="view-btn" 
-                whileHover={{ scale: 1.04 }} 
-                whileTap={{ scale: 0.96 }}
-                aria-label={`View ${p.title} project details`}
-              >
-                View Project
-              </motion.a>
+              {p.link && (
+                <motion.a 
+                  href={p.link} 
+                  target="_blank" 
+                  rel="noreferrer" 
+                  className="view-btn" 
+                  whileHover={{ scale: 1.04 }} 
+                  whileTap={{ scale: 0.96 }}
+                  aria-label={`View ${p.title} project details`}
+                >
+                  View Project
+                </motion.a>
+              )}
             </div>
           </motion.div>
         ))}
