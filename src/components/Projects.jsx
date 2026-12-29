@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import InView, { fadeUp, stagger } from "./InView";
+import VideoEditingSection from "./VideoEditingSection";
 import { GRAPHIC_ROW1, GRAPHIC_ROW2, UIUX_PROJECTS } from "../constants/data";
 
 function GCard({ p, i }) {
@@ -66,18 +67,7 @@ export default function Projects() {
         ))}
       </div>
 
-      <motion.div className="edits-cta" variants={fadeUp} custom={1} style={{ marginTop: 80 }}>
-        <motion.h3 className="sub-heading" style={{ marginBottom: 0, width: "100%", textAlign: "left" }}>My editing works</motion.h3>
-        <motion.a
-          href="https://drive.google.com/drive/folders/1FqMTHGMpMR1v0YAuI1NQih2jTVfsyaOf"
-          target="_blank" rel="noreferrer"
-          className="view-btn"
-          whileHover={{ scale: 1.04 }} whileTap={{ scale: 0.96 }}
-          aria-label="View more of my works on Google Drive"
-        >
-          View my works
-        </motion.a>
-      </motion.div>
+      <VideoEditingSection />
     </InView>
   );
 }
